@@ -313,7 +313,7 @@ end
 vim.g.trim_trailing_slash = trim_trailing_slash
 
 vim.g.data_dir = trim_trailing_slash(vim.fn.stdpath('data'))
-vim.g.log_dir = trim_trailing_slash(vim.fn.stdpath('log')) .. '/logs'
+vim.g.log_dir = vim.fs.joinpath(vim.fn.stdpath('state'), 'logs')
 vim.g.config_dir = trim_trailing_slash(vim.fn.stdpath('config'))
 vim.g.cache_dir = trim_trailing_slash(vim.fn.stdpath('cache'))
 vim.g.state_dir = trim_trailing_slash(vim.fn.stdpath('state'))

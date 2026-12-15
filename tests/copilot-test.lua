@@ -136,7 +136,7 @@ local function scenario(scope)
   )
   check(
     notifications[#notifications].params.textDocument.uri
-      == vim.uri_from_bufnr(buf),
+      == vim.uri.from_buf(buf),
     'initial focus missing'
   )
 
@@ -167,7 +167,7 @@ local function scenario(scope)
   vim.api.nvim_set_current_buf(buf)
   check(
     notifications[#notifications].params.textDocument.uri
-      == vim.uri_from_bufnr(buf),
+      == vim.uri.from_buf(buf),
     'focus not restored'
   )
 

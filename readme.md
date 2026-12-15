@@ -16,7 +16,7 @@ This is a personal setup, not a minimal starter config. Review local paths, envi
 
 ## Requirements
 
-- Neovim 0.12 or newer.
+- Neovim 0.13 or newer.
 - Git and curl for installing plugins and tools.
 - Node.js LTS for Node-based tools. `mise.toml` tracks Node LTS.
 - Additional command-line tools depend on the features you use, such as ripgrep, fd, fzf, bat, and tmux.

@@ -152,7 +152,7 @@ function M.focus(bufnr)
       and current.client.id == client.id
       and active(bufnr, current)
     then
-      params = { textDocument = { uri = vim.uri_from_bufnr(bufnr) } }
+      params = { textDocument = { uri = vim.uri.from_buf(bufnr) } }
     end
     client:notify('textDocument/didFocus', params)
   end

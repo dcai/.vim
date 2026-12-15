@@ -1,6 +1,6 @@
 # Neovim Configuration
 
-This repository contains a Lua-first Neovim configuration with retained legacy Vimscript. Target Neovim 0.12 or newer. This is a personal setup, so local paths and external tools may need platform-specific handling.
+This repository contains a Lua-first Neovim configuration with retained legacy Vimscript. Target Neovim 0.13 or newer. This is a personal setup, so local paths and external tools may need platform-specific handling.
 
 ## Repository Map
 
